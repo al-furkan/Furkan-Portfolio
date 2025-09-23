@@ -71,8 +71,9 @@ export default function Home() {
       />
 
       {/* Sections */}
-      <Hero themeColor={colors[theme]} />
-
+      {/* Hero reacts to theme + darkMode */}
+      <Hero darkMode={darkMode} theme={theme} />
+    
       <About themeColor={colors[theme]} />
 
       <Skills themeColor={colors[theme]} />
