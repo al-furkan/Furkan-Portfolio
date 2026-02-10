@@ -51,7 +51,7 @@ export default function About() {
               <div className="flex-shrink-0 text-center mr-2">
                 {/* large years number, responsive */}
                 <h1 className="text-[4.5rem] md:text-[6rem] leading-[0.9] font-extrabold text-[var(--primary)]">
-                  15
+                  2
                 </h1>
                 <h5 className="tracking-widest text-sm md:text-base">Years</h5>
               </div>

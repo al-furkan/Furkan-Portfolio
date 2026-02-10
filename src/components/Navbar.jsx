@@ -26,7 +26,7 @@ export default function Navbar({ darkMode, setDarkMode, theme, setTheme }) {
       <div className="container mx-auto px-4 flex justify-between items-center py-4 md:py-6">
         {/* Logo */}
         <h1 className={`text-xl md:text-2xl font-bold ${fontColor}`}>
-          <a href="#home">Furkan.dev</a>
+          <a href="#home">Furkan</a>
         </h1>
 
         {/* Nav Links */}

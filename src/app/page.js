@@ -7,6 +7,11 @@ import Navbar from "@/components/Navbar"
 import Hero from "@/components/Hero"
 import About from "@/components/About"
 import Skills from "@/components/Skills"
+import ProjectsSection from "@/components/ProjectsSection"
+import ServicesSection from "@/components/ServicesSection"
+import Footer from "@/components/Footer"
+import Contact from "@/components/Contact"
+import Testimonial from "@/components/Testimonial"
 // import About from "@/components/About"
 // import Skills from "@/components/Skills"
 // import Services from "@/components/Services"
@@ -77,6 +82,19 @@ export default function Home() {
       <About themeColor={colors[theme]} />
 
       <Skills themeColor={colors[theme]} />
+
+       <ProjectsSection themeColor={colors[theme]} />
+
+       <ServicesSection themeColor={colors[theme]} />
+
+       <Contact   themeColor={colors[theme]} />
+
+       <Testimonial   themeColor={colors[theme]} />
+
+
+        <Footer themeColor={colors[theme]} />
+
+
 
       {/* 
    

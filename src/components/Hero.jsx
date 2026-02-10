@@ -17,12 +17,12 @@ export default function Hero({ darkMode, theme }) {
 
   // Map theme to profile image
   const profiles = {
-    primary: "/img/profile.png",
-    red: "/img/red-profile.png",
-    yellow: "/img/yellow-profile.png",
-    green: "/img/green-profile.png",
-    custom: "/img/custom-profile.png",
-    dark: "/img/white-profile.png",
+    primary: "/myimg/remote-web-developer-nextjs-mern-php-laravel-md-al-furkan.png",
+    red: "/myimg/remote-web-developer-nextjs-mern-php-laravel-md-al-furkan.png",
+    yellow: "/myimg/remote-web-developer-nextjs-mern-php-laravel-md-al-furkan.png",
+    green: "/myimg/remote-web-developer-nextjs-mern-php-laravel-md-al-furkan.png",
+    custom: "/myimg/remote-web-developer-nextjs-mern-php-laravel-md-al-furkan.png",
+    dark: "/myimg/remote-web-developer-nextjs-mern-php-laravel-md-al-furkan.png",
   }
 
   // Determine current background & profile image
@@ -33,26 +33,26 @@ export default function Hero({ darkMode, theme }) {
   if (darkMode) {
     heroBg = backgrounds.dark
     profileImg = profiles.dark
-    textColor = "text-white"
+   textColor = theme === "dark" ? "text-white" : "text-black"
   } else if (theme && backgrounds[theme]) {
     heroBg = backgrounds[theme]
     profileImg = profiles[theme]
-    textColor = theme === "yellow" ? "text-black" : "text-white"
+    textColor = theme === "dark" ? "text-white" : "text-black"
   }
 
   return (
     <section
       id="home"
-      className={`w-full py-16 md:py-24 lg:py-32 bg-cover bg-no-repeat bg-center transition-all duration-500`}
+      className={`w-full h-screen py-16 md:py-24 lg:py-32 bg-cover bg-no-repeat bg-center `}
       style={{ backgroundImage: `url('${heroBg}')` }}
     >
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left */}
           <div className={`space-y-6 text-center lg:text-left ${textColor}`}>
-            <h3 className="text-[var(--primary)] font-semibold text-lg">I'm</h3>
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold">Furkan</h1>
-            <h2 className={`text-lg sm:text-xl md:text-2xl min-h-[32px] ${textColor}`}>
+            <h3 className={`font-semibold text-2xl`}>I'm</h3>
+            <h1 className={`text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold ${textColor}`}>Furkan</h1>
+            <h2 className={`text-2xl sm:text-4xl md:text-6xl font-semibold ${textColor}`}>
               <ReactTyped
                 strings={["Web Designer", "Web Developer", "Frontend Developer", "App Designer", "App Developer"]}
                 typeSpeed={60}
